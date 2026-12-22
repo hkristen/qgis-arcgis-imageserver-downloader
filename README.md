@@ -1,5 +1,7 @@
 # ArcGIS ImageServer Downloader for QGIS
 
+> **Status:** Maintained. Used by others, see the [QGIS plugin page](https://plugins.qgis.org/plugins/arcgis_imageserver_downloader). Reviewed December 2026.
+
 [![QGIS Plugin](https://img.shields.io/badge/QGIS-Plugin-green.svg)](https://plugins.qgis.org/plugins/arcgis_imageserver_downloader)
 [![Version](https://img.shields.io/badge/version-0.1.4-blue.svg)](https://plugins.qgis.org/plugins/arcgis_imageserver_downloader)
 [![License](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
